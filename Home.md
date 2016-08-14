@@ -28,5 +28,9 @@ Doing it second time, we would question ourself what I did? How I did? In which 
 ## How to start the App with Electron
 * Open a cmd
 * Go to the root directory
-* Run npm install && npm start
+* Run: npm install && npm start
 
+## How to create Electron-Package
+* Download & Install: npm install electron-packager -g
+* Run: npm install
+* Run: electron-packager ./ --platform=darwin --arch=x64 --overwrite  (this will create/overwirte runnable windows exe)
