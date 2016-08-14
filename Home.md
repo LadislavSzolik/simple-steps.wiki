@@ -25,7 +25,7 @@ Doing it second time, we would question ourself what I did? How I did? In which 
 * Mobile version 
 
 
-# How to start with electron
+## How to start the App with Electron
 * Open a cmd
 * Go to the root directory
 * Run npm install && npm start
