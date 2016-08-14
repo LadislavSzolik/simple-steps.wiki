@@ -23,3 +23,10 @@ Doing it second time, we would question ourself what I did? How I did? In which 
 * Add Copy button to the side of the step. It copies a section from the step, which is marked to be copied.
 * Desktop version
 * Mobile version 
+
+
+# How to start with electron
+#Open a cmd
+#Go to the root directory
+#Run npm install && npm start
+
