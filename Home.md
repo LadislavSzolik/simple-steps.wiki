@@ -26,7 +26,7 @@ Doing it second time, we would question ourself what I did? How I did? In which 
 
 
 # How to start with electron
-#Open a cmd
-#Go to the root directory
-#Run npm install && npm start
+* Open a cmd
+* Go to the root directory
+* Run npm install && npm start
 
